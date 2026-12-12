@@ -1,0 +1,6 @@
+{
+  "name": "VoxStage",
+  "description": "Character voice synthesis and dialogue post-production studio for YouTube series creators, featuring locked character vocal profiles, emotional direction, customizable accents, and broadcast-grade audio exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
